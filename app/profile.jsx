@@ -24,7 +24,7 @@ export default function ProfileScreen() {
         <Image source={Logo} style={styles.avatar} />
       </View>
 
-      <Text style={styles.userName}>Robb Dagohoy</Text>
+      <Text style={styles.userName}>Lucia Caminos</Text>
       <Text style={styles.userRole}>BS IT Student / Developer</Text>
 
       <View style={styles.card}>
