@@ -25,7 +25,7 @@ export default function ProfileScreen() {
       </View>
 
       <Text style={styles.userName}>Lucia Caminos</Text>
-      <Text style={styles.userRole}>BS IT Student / Developer</Text>
+      <Text style={styles.userRole}>GTA 6 Main Character</Text>
 
       <View style={styles.card}>
         <Text style={styles.cardTitle}>Application Info</Text>
