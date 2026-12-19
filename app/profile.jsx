@@ -79,7 +79,9 @@ const styles = StyleSheet.create({
   card: { 
     backgroundColor: "#1e1e1e", 
     padding: 20, 
-    borderRadius: 8
+    borderRadius: 10,
+    borderColor: "#fefefe",
+    borderWidth: 1,
   },
   cardTitle: {
     color: "#E50914",
