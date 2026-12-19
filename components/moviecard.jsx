@@ -7,7 +7,7 @@ import { StyleSheet, Text, View, Pressable, Image } from 'react-native';
  */
 export default function MovieCard({ item, onPress }) {
   const releaseYear = item.release_date ? item.release_date.split('-')[0] : 'N/A';
-  const rating = item.vote_average ? item.vote_average.toFixed(1) : 'N/A';
+  const rating = item.vote_average ? item.vote_average.toFixed(1) : 'N/A'; 
 
   return (
     <Pressable style={styles.card} onPress={onPress}>
@@ -22,7 +22,7 @@ export default function MovieCard({ item, onPress }) {
       <View style={styles.cardDetails}>
         <Text style={styles.movieTitle} numberOfLines={1}>{item.title}</Text>
         <View style={styles.meta}>
-          <Text style={styles.rating}>Rating: {rating} / 10</Text>
+          <Text style={styles.rating}>Rating: {rating} / 10</Text> 
           <Text style={styles.movieMeta}>Release Date: {releaseYear}</Text>
         </View>
         <Text style={styles.overviewSnippet} numberOfLines={3}>

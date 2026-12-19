@@ -52,12 +52,12 @@ const styles = StyleSheet.create({
   backTxt: { 
     color: "#E50914", 
     fontSize: 14, 
-    fontWeight: "bold" 
+    fontWeight: "bold", 
   },
   avatar: {
-    height: 120,
-    width: 120,
-    borderRadius: 60,
+    height: 200,
+    width: 200,
+    borderRadius: 100,
     marginTop: 5,
     borderColor: "#E50914",
     borderWidth: 2,
@@ -79,7 +79,7 @@ const styles = StyleSheet.create({
   card: { 
     backgroundColor: "#1e1e1e", 
     padding: 20, 
-    borderRadius: 8 
+    borderRadius: 8
   },
   cardTitle: {
     color: "#E50914",
